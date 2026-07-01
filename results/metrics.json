@@ -1,0 +1,14 @@
+{
+  "Baseline: Linear Regression": {
+    "rmse": 20.820465428402574,
+    "nasa_score": 1254.401635128247
+  },
+  "Baseline: Random Forest": {
+    "rmse": 17.475859782829993,
+    "nasa_score": 956.8029390576654
+  },
+  "Improved: RF + rolling/slope feats": {
+    "rmse": 18.00987187613684,
+    "nasa_score": 1027.576511947369
+  }
+}
